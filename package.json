@@ -1,5 +1,5 @@
 {
-  "name": "craving-locale",
+  "name": "@gotomars4Dlab/craving-locale",
   "version": "1.0.0",
   "description": "Localization library designed for the Craving Platform by Go to Mars.",
   "main": "dist/index.js",
