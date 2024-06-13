@@ -5,7 +5,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com/@aldoapicella"
+    "registry": "https://npm.pkg.github.com/@gotomars4Dlab"
   },
   "devDependencies": {
     "typescript": "^4.0.0"
